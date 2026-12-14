@@ -68,7 +68,7 @@ Incremental update, idempotent:
 python update.py
 ```
 
-Every night at 21:30, `paseo-jobs/poteto-prompts` runs: collect -> rough screen -> write [`inbox/`](inbox/) -> commit and push only when something changed. `inbox/` contains links, word counts, and signal scores, never the full text, so the public repo does not become a full mirror.
+Every night at 21:30, `ops-jobs/poteto-prompts` runs: collect -> rough screen -> write [`inbox/`](inbox/) -> commit and push only when something changed. `inbox/` contains links, word counts, and signal scores, never the full text, so the public repo does not become a full mirror.
 
 ## Copyright
 

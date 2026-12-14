@@ -24,7 +24,7 @@
 
 ## 夜间作业
 
-Paseo schedule `poteto-prompts-nightly`（`c9a2b5a3`），每天 21:30（Asia/Shanghai），脚本在 `paseo-jobs/poteto-prompts/poteto-prompts.mjs`。
+Paseo schedule `poteto-prompts-nightly`（`c9a2b5a3`），每天 21:30（Asia/Shanghai），脚本在 `ops-jobs/poteto-prompts/poteto-prompts.mjs`。
 
 流程：`update.py` 采集 → `screen.py` 粗筛 → 写 `inbox/` → 有变化才提交并推送。已实跑验证通过（run `9b45319e`）。
 
