@@ -1,88 +1,88 @@
-# Poteto 提示词库
+# poteto-prompts
 
-收集 Lauren Tan（X 上的 [@poteto](https://x.com/poteto)，Grok Bot 团队首席工程师）发布的提示词，逐条保留英文原文，配中文翻译和使用分析。
+English | [中文](README.zh-CN.md)
 
-A curated, annotated Chinese edition of the prompts Lauren Tan publishes on X.
+A curated, annotated Chinese edition of the prompts Lauren Tan ([@poteto](https://x.com/poteto), first engineer on the Grok Bot team) publishes on X. Each entry keeps the English original, adds a Chinese translation, and explains where it applies.
 
-这不是收藏夹。每条都要回答三个问题：它对准哪种失效、为什么有效、换到你的场景怎么改。
+This is not a hoard. Every entry answers three questions: what failure it targets, why it works, and how to adapt it to your own context.
 
-## 里面有什么
+## What's inside
 
-**9 条提示词**，一条一个目录，路径 `skills/<name>/SKILL.md`，固定四段：原文、译文、它解决什么、怎么迁移。
+**9 prompts**, one directory each, at `skills/<name>/SKILL.md`, always four sections: original, translation, what it solves, and how to adapt it.
 
-| 编号 | 条目 | 用途 |
+| ID | Prompt | Use |
 |---|---|---|
-| [A01](skills/delusional-goals/SKILL.md) | 目标要带点妄想 | 把 agent 顶出局部修补 |
-| [A02](skills/trust-pyramid/SKILL.md) | 信任倒金字塔 | 决定力气花在哪 |
-| [A03](skills/audit-unstructured-text/SKILL.md) | 审计无结构文本 | 清理越堆越多的规则文档 |
-| [A04](skills/rageprompt/SKILL.md) | rageprompt | 压测与并发任务的话术模板 |
-| [A05](skills/music-spec/SKILL.md) | 音乐生成规格 | 把细节定死，写规格而非许愿 |
-| [A06](skills/learn-new-words/SKILL.md) | 学新词 | 词量决定需求上限 |
-| [A07](skills/reframe/SKILL.md) | 教术语，然后重写 | 说不清想要什么时用 |
-| [A08](skills/no-useless-comments/SKILL.md) | 清理无用注释 | 断掉坏例子的传播链 |
-| [A09](skills/build-your-team/SKILL.md) | 搭你的团队 | 像带新人一样配 bot |
+| [A01](skills/delusional-goals/SKILL.md) | Delusional goals | Push an agent past local fixes |
+| [A02](skills/trust-pyramid/SKILL.md) | Trust pyramid | Decide where to spend effort |
+| [A03](skills/audit-unstructured-text/SKILL.md) | Audit unstructured text | Clean up rule docs that keep growing |
+| [A04](skills/rageprompt/SKILL.md) | Rageprompt | Stress-test and parallel-task phrasing |
+| [A05](skills/music-spec/SKILL.md) | Music generation spec | Pin details with a spec, not wishes |
+| [A06](skills/learn-new-words/SKILL.md) | Learn new words | Vocabulary sets the ceiling on demand |
+| [A07](skills/reframe/SKILL.md) | Teach the words, then rewrite | When you cannot say what you want |
+| [A08](skills/no-useless-comments/SKILL.md) | Remove useless comments | Break the chain of bad examples |
+| [A09](skills/build-your-team/SKILL.md) | Build your team | Configure bots like onboarding new people |
 
-**7 条心法**，在 [`principles/`](principles/)。不是成品提示词，是判断依据，要用时自己扩写成指令。
+**7 principles** in [`principles/`](principles/). They are judgment criteria, not finished prompts; expand them yourself when you need a concrete instruction.
 
-全部条目见 [索引](index.md)。
+All entries: [index](index.md).
 
-## 怎么读
+## How to read
 
-先看 [怎么读一条](docs/guide/01-怎么读.md)：四段各管什么，什么算值得抄。
+Start with [how to read one entry](docs/guide/01-怎么读.md): what each of the four sections does, and what is worth copying.
 
-## 收录标准
+## Collection standard
 
-三条同时满足才收：
+All three must hold:
 
-1. 对 AI 说 — 主语是 AI，不是读者
-2. 可执行 — 能直接粘进对话框，或能写成 skill
-3. 可迁移 — 换掉领域之后仍然成立
+1. Written for AI: the subject is AI, not the reader.
+2. Executable: it can be pasted into a chat box or turned into a skill.
+3. Portable: it still holds after changing domains.
 
-只收她本人写的，主贴和她的回复都算。转发、引用里别人的话一律不收。
+Only her own writing; replies count. Reposts and quotes of other people are excluded.
 
-## 仓库结构
+## Repo layout
 
+```text
+skills/<name>/SKILL.md   one prompt per directory, with name/description front matter
+principles/<name>.md     principles, read-only
+docs/guide/              getting-started notes
+index.md                 all entries at a glance
+.claude-plugin/          plugin manifest; install it to let an agent search these entries
+update.py                incremental update from the top of the timeline, deduped by ID
+collect_fx.py            timeline collection with a cursor
+collect_wayback.py       list historical URLs from an archive site
+fetch_wayback.py         verify authorship step by step by ID
+NOTICE.md                copyright and attribution
+LICENSE                  license for scripts and translations
 ```
-skills/<name>/SKILL.md   一条提示词一个目录，带 name/description 前言
-principles/<name>.md     心法，纯阅读
-docs/guide/              上手说明
-index.md                 全部条目一览
-.claude-plugin/          插件清单，装上即可让 agent 检索到这些条目
-update.py                增量更新，从时间线顶部拉，按 ID 去重
-collect_fx.py            时间线采集，带 cursor
-collect_wayback.py       从存档站列历史地址
-fetch_wayback.py         按 ID 逐条核作者，回补历史
-NOTICE.md                版权与归属
-LICENSE                  脚本与译文的许可
-```
 
-原始时间线存档在本地 `raw/`，不随仓库公开。
+The raw timeline archive stays in local `raw/` and is not published with the repo.
 
-## 数据从哪来
+## Data source
 
-X 的公开时间线接口，不需要登录，也不保存任何账号凭据。采集只保留作者是她本人的内容。筛选由人判断，脚本只负责预筛。
+The public X timeline endpoint; no login and no stored account credentials. Collection keeps only content authored by her. Screening is a human decision; scripts only pre-filter.
 
-更新增量跑一条命令，幂等，重复跑不会重复入库：
+Incremental update, idempotent:
 
-```
+```sh
 python update.py
 ```
 
-每晚 21:30 由 `paseo-jobs/poteto-prompts` 自动跑一次：采集 → 粗筛 → 写 [`inbox/`](inbox/) → 有变化才提交并推送。`inbox/` 里只有链接、字数和信号分，没有原文，所以公开仓库里不会出现逐条转载。
+Every night at 21:30, `paseo-jobs/poteto-prompts` runs: collect -> rough screen -> write [`inbox/`](inbox/) -> commit and push only when something changed. `inbox/` contains links, word counts, and signal scores, never the full text, so the public repo does not become a full mirror.
 
-## 版权
+## Copyright
 
-原文版权归 Lauren Tan 所有。本仓库只做逐段引用、翻译和批注，每条附原帖链接，不替代原帖。详见 [NOTICE.md](NOTICE.md)。
+The original text is copyright Lauren Tan. This repo only quotes passages, translates, and annotates; every entry links to the original post and does not replace it. See [NOTICE.md](NOTICE.md).
 
-权利人要求下架的条目会立即删除。
+Entries are removed immediately on request from the author or rights holder.
 
-## 状态
+## Status
 
-- 已经整理成条目 16 条，覆盖 2026-10-09 至 2026-12-14
-- 原始层 489 条，覆盖 2026-05 至 2026-12-14（早期部分是存档站补的）
-- 不再往前回溯，只跑增量
-- 计划每月把新增的原始条目过一遍，该收的收进 `skills/` 或 `principles/`
+- 16 entries curated, covering 2026-10-09 to 2026-12-14.
+- 489 raw items, covering 2026-05 to 2026-12-14 (early items recovered from an archive site).
+- No further backfill; incremental only.
+- Plan: review new raw items monthly and promote what deserves a place in `skills/` or `principles/`.
 
-## 贡献
+## Contributing
 
-发现漏掉的帖子，开 issue 附原帖链接。不接受没有链接的转述。
+If you find a missing post, open an issue with the original link. Reposts without a link are not accepted.
