@@ -6,7 +6,7 @@ import json
 import pathlib
 import re
 
-ROOT = pathlib.Path(r"C:\Users\flyzh\Project\poteto-prompts")
+ROOT = pathlib.Path(__file__).resolve().parent
 SRC = ROOT / "提示词库.md"
 
 GROUPS = {
