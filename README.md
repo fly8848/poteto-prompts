@@ -4,24 +4,31 @@
 
 A curated, annotated Chinese edition of the prompts Lauren Tan publishes on X.
 
-这不是收藏夹。每条都要回答三个问题：它针对哪种失效、为什么有效、换到你的场景怎么改。
+这不是收藏夹。每条都要回答三个问题：它对准哪种失效、为什么有效、换到你的场景怎么改。
 
 ## 里面有什么
 
-16 条，分四类。
+**9 条提示词**，一条一个目录，路径 `skills/<name>/SKILL.md`，固定四段：原文、译文、它解决什么、怎么迁移。
 
-| 文件 | 内容 | 条数 |
+| 编号 | 条目 | 用途 |
 |---|---|---|
-| [01 目标与验证](prompts/01-目标与验证.md) | 怎么定目标，怎么验收结果 | 3 |
-| [02 表达与规格](prompts/02-表达与规格.md) | 怎么把想要的东西说清楚 | 3 |
-| [03 代码库与团队](prompts/03-代码库与团队.md) | 怎么治理代码库，怎么派活给多个 agent | 3 |
-| [04 心法](prompts/04-心法.md) | 判断依据，不是成品提示词 | 7 |
+| [A01](skills/delusional-goals/SKILL.md) | 目标要带点妄想 | 把 agent 顶出局部修补 |
+| [A02](skills/trust-pyramid/SKILL.md) | 信任倒金字塔 | 决定力气花在哪 |
+| [A03](skills/audit-unstructured-text/SKILL.md) | 审计无结构文本 | 清理越堆越多的规则文档 |
+| [A04](skills/rageprompt/SKILL.md) | rageprompt | 压测与并发任务的话术模板 |
+| [A05](skills/music-spec/SKILL.md) | 音乐生成规格 | 把细节定死，写规格而非许愿 |
+| [A06](skills/learn-new-words/SKILL.md) | 学新词 | 词量决定需求上限 |
+| [A07](skills/reframe/SKILL.md) | 教术语，然后重写 | 说不清想要什么时用 |
+| [A08](skills/no-useless-comments/SKILL.md) | 清理无用注释 | 断掉坏例子的传播链 |
+| [A09](skills/build-your-team/SKILL.md) | 搭你的团队 | 像带新人一样配 bot |
 
-全部条目见 [索引](prompts/index.md)。
+**7 条心法**，在 [`principles/`](principles/)。不是成品提示词，是判断依据，要用时自己扩写成指令。
+
+全部条目见 [索引](index.md)。
 
 ## 怎么读
 
-每条固定四段：**原文**（逐字，进代码块）、**译文**（按段对齐，不意译）、**它解决什么**、**怎么迁移**。最后两段是重点，只抄原文不解决问题。
+先看 [怎么读一条](docs/guide/01-怎么读.md)：四段各管什么，什么算值得抄。
 
 ## 收录标准
 
@@ -36,15 +43,16 @@ A curated, annotated Chinese edition of the prompts Lauren Tan publishes on X.
 ## 仓库结构
 
 ```
-prompts/         成品层，按主题分文件，只增不覆盖
-  index.md       全部条目一览
-collect_fx.py    采集：公开时间线接口，按作者过滤
-backfill.py      历史回溯，分轮续跑
-split_library.py 单文件拆分成主题文件
-README.md        本文件
-NOTICE.md        版权与归属
-LICENSE          脚本与译文的许可
-next.md          进度与待办
+skills/<name>/SKILL.md   一条提示词一个目录，带 name/description 前言
+principles/<name>.md     心法，纯阅读
+docs/guide/              上手说明
+index.md                 全部条目一览
+.claude-plugin/          插件清单，装上即可让 agent 检索到这些条目
+collect_fx.py            采集：公开时间线接口，按作者过滤
+backfill.py              历史回溯，分轮续跑
+split_library.py         早期的单文件拆分脚本
+NOTICE.md                版权与归属
+LICENSE                  脚本与译文的许可
 ```
 
 原始时间线存档在本地 `raw/`，不随仓库公开。

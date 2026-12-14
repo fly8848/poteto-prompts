@@ -1,0 +1,15 @@
+{
+  "name": "poteto-prompts",
+  "description": "Lauren Tan (@poteto) 在 X 上发布的提示词，逐条原文加中文译注。",
+  "version": "0.1.0",
+  "author": {
+    "name": "poteto-prompts contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "prompts",
+    "prompt-engineering",
+    "agents",
+    "chinese"
+  ]
+}
