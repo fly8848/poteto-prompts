@@ -1,0 +1,20 @@
+# 忽略项
+
+# 原始存档不入库。里面是完整的逐条原话，整体公开属于转载。
+raw/
+state.json
+backfill.log
+
+# 拆分前的历史版本
+archive/
+
+# 运行环境
+.venv/
+__pycache__/
+*.pyc
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
