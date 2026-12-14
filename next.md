@@ -22,6 +22,14 @@
 6. 补 `docs/guide/` 第二篇：自己收集。写接口、去重、为什么不能靠 URL 判作者
 7. 如果哪天要自动跑，加一个计划任务调 `update.py` 就行，脚本本身已经幂等
 
+## 夜间作业
+
+Paseo schedule `poteto-prompts-nightly`（`c9a2b5a3`），每天 21:30（Asia/Shanghai），脚本在 `paseo-jobs/poteto-prompts/poteto-prompts.mjs`。
+
+流程：`update.py` 采集 → `screen.py` 粗筛 → 写 `inbox/` → 有变化才提交并推送。已实跑验证通过（run `9b45319e`）。
+
+约束：provider 用 `doubao` + `bypass_permissions`，因为 `claude` 当前是 disabled。没有远端时报「已提交，未推送」，不报错。手动跑 `node ...poteto-prompts.mjs --dry-run`。
+
 ## 已知边界
 
 - 时间线接口的 cursor 有底，大概三百多条就到头。所以历史只能靠存档站补，新内容不受影响
