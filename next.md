@@ -24,7 +24,7 @@
 
 ## 夜间作业
 
-Paseo schedule `poteto-prompts-nightly`（`c9a2b5a3`），每天 21:30（Asia/Shanghai），脚本在 `C:\Users\flyzh\Project\ops-jobs\poteto-prompts\poteto-prompts.mjs`。
+每天 21:30（Asia/Shanghai）由 `ops-jobs` 的调度跑（Windows 计划任务，或双击 `run-now.cmd` 手动补齐），脚本在 `C:\Users\flyzh\Project\ops-jobs\poteto-prompts\poteto-prompts.mjs`。
 
 流程：`update.py` 采集 → `screen.py` 粗筛 → 写 `inbox/` → 有变化才提交并推送。已实跑验证通过（run `9b45319e`）。
 
