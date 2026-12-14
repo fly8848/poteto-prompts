@@ -4,6 +4,8 @@
 raw/
 state.json
 backfill.log
+wayback_fetch.log
+wayback_run.log
 
 # 拆分前的历史版本
 archive/
