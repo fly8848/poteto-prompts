@@ -1,0 +1,7 @@
+# 统一换行符，避免 Windows 与 macOS 协作时整文件 diff
+* text=auto eol=lf
+
+*.py  text
+*.md  text
+*.jsonl text
+*.png binary
