@@ -28,7 +28,7 @@ All entries: [index](index.md).
 
 ## How to read
 
-Start with [how to read one entry](docs/guide/01-怎么读.md): what each of the four sections does, and what is worth copying.
+Start with [how to read one entry](docs/guide/01-how-to-read.md): what each of the four sections does, and what is worth copying.
 
 ## Collection standard
 
@@ -68,7 +68,7 @@ Incremental update, idempotent:
 python update.py
 ```
 
-Every night at 21:30, `ops-jobs/poteto-prompts` runs: collect -> rough screen -> write [`inbox/`](inbox/) -> commit and push only when something changed. `inbox/` contains links, word counts, and signal scores, never the full text, so the public repo does not become a full mirror.
+A full run is `update.py` (collect) -> `screen.py` (rough screen) -> write [`inbox/`](inbox/) -> commit and push only when something changed. Both steps are idempotent, so any external scheduler can call them; this repo owns no schedule and promises no time of day. `inbox/` contains links, word counts, and signal scores, never the full text, so the public repo does not become a full mirror.
 
 ## Copyright
 
