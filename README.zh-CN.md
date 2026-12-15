@@ -30,7 +30,7 @@ A curated, annotated Chinese edition of the prompts Lauren Tan publishes on X.
 
 ## 怎么读
 
-先看 [怎么读一条](docs/guide/01-怎么读.md)：四段各管什么，什么算值得抄。
+先看 [怎么读一条](docs/zh-CN/guide/01-how-to-read.md)：四段各管什么，什么算值得抄。
 
 ## 收录标准
 
@@ -70,7 +70,7 @@ X 的公开时间线接口，不需要登录，也不保存任何账号凭据。
 python update.py
 ```
 
-每晚 21:30 由 `ops-jobs/poteto-prompts` 自动跑一次：采集 → 粗筛 → 写 [`inbox/`](inbox/) → 有变化才提交并推送。`inbox/` 里只有链接、字数和信号分，没有原文，所以公开仓库里不会出现逐条转载。
+一次完整跑是 `update.py` 采集 → `screen.py` 粗筛 → 写 [`inbox/`](inbox/) → 有变化才提交并推送。两步都幂等，任何外部调度器都能调；仓内不设调度、不承诺时点。`inbox/` 里只有链接、字数和信号分，没有原文，所以公开仓库里不会出现逐条转载。
 
 ## 版权
 

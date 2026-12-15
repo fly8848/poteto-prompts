@@ -22,13 +22,11 @@
 6. 补 `docs/guide/` 第二篇：自己收集。写接口、去重、为什么不能靠 URL 判作者
 7. 如果哪天要自动跑，加一个计划任务调 `update.py` 就行，脚本本身已经幂等
 
-## 夜间作业
+## 自动化
 
-每天 21:30（Asia/Shanghai）由 `ops-jobs` 的调度跑（Windows 计划任务，或双击 `run-now.cmd` 手动补齐），脚本在 `C:\Users\flyzh\Project\ops-jobs\poteto-prompts\poteto-prompts.mjs`。
+采集与粗筛两步都幂等，可被任意外部调度器调用；仓内不设调度，也不承诺时点。一次完整跑：`update.py` 采集 → `screen.py` 粗筛 → 写 `inbox/`，产物只有链接、字数和信号分。
 
-流程：`update.py` 采集 → `screen.py` 粗筛 → 写 `inbox/` → 有变化才提交并推送。已实跑验证通过（run `9b45319e`）。
-
-约束：provider 用 `doubao` + `bypass_permissions`，因为 `claude` 当前是 disabled。没有远端时报「已提交，未推送」，不报错。手动跑 `node ...poteto-prompts.mjs --dry-run`。
+调度器怎么写不在本仓的职责内；本仓只保证这两条命令单独跑、重复跑都安全。
 
 ## 已知边界
 

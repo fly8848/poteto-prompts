@@ -15,7 +15,7 @@
 | [A09](skills/build-your-team/SKILL.md) | 让 bot 读这条，然后帮你搭团队 | 2026-10-31 | 提示词 | agent 配置 / 团队 / 复述确认 | [原帖](https://x.com/poteto/status/2116576229319233596) |
 | [B01](principles/small-patches-harm.md) | 小补丁有害 | 2026-11-14 | 心法 |  | [原帖](https://x.com/poteto/status/2121646643124809848) |
 | [B02](principles/adversarial-reviews-waste-tokens.md) | 对抗式评审是浪费 token | 2026-11-03 | 心法 |  | [原帖](https://x.com/poteto/status/2117437607940681849) |
-| [B03](principles/comments-are-viruses.md) | 注释是病毒 | 2026-10-13 | 心法 |  | [原帖](见 A08) |
+| [B03](principles/comments-are-viruses.md) | 注释是病毒 | 2026-10-13 | 心法 |  | 见 A08 |
 | [B04](principles/skill-compression.md) | 技能压缩 | 2026-10-09 | 心法 |  | [原帖](https://x.com/poteto/status/2113537339165405568) |
 | [B05](principles/you-get-what-you-can-imagine.md) | 你只能要到你想得到的东西 | 2026-12-14 | 心法 |  | [原帖](https://x.com/poteto/status/2132279637657235527) |
 | [B06](principles/software-factory.md) | 软件工厂这个词不准确 | 2026-11-06 | 心法 |  | [原帖](https://x.com/poteto/status/2118454418983387529) |
