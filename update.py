@@ -20,6 +20,7 @@ def main() -> None:
     fresh = {}
     cursor = None
     stale_pages = 0
+    ok_pages = 0
 
     for page in range(1, PAGES + 1):
         url = cf.BASE + ("?cursor=" + urllib.parse.quote(cursor) if cursor else "")
@@ -29,6 +30,7 @@ def main() -> None:
             print("第 %d 页失败：%s" % (page, e))
             break
 
+        ok_pages += 1
         items = data.get("results") or []
         hers = cf.keep_only_hers(items)
         added = 0
@@ -52,6 +54,11 @@ def main() -> None:
         with cf.OUT.open("a", encoding="utf-8") as f:
             for rec in sorted(fresh.values(), key=lambda r: r.get("created_at") or ""):
                 f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+
+    # 一页都没成功 = 上游不可用，必须非零退出：否则夜间任务会安静地"正常"结束。
+    if ok_pages == 0:
+        print("\n采集失败：0 页成功，上游接口不可用")
+        sys.exit(3)
 
     print("\n新增 %d 条，库里累计 %d 条" % (len(fresh), len(seen) + len(fresh)))
     for rec in sorted(fresh.values(), key=lambda r: r.get("created_at") or ""):
