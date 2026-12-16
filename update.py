@@ -23,7 +23,7 @@ def main() -> None:
     ok_pages = 0
 
     for page in range(1, PAGES + 1):
-        url = cf.BASE + ("?cursor=" + urllib.parse.quote(cursor) if cursor else "")
+        url = cf.BASE + ("&cursor=" + urllib.parse.quote(cursor) if cursor else "")
         try:
             data = cf.fetch(url)
         except Exception as e:
