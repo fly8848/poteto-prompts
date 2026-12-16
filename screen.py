@@ -13,7 +13,7 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parent
 RAW = ROOT / "raw" / "poteto.jsonl"
 INBOX = ROOT / "inbox"
-SKILLS = ROOT / "skills"
+PROMPTS = ROOT / "prompts"
 PRINCIPLES = ROOT / "principles"
 
 SIGNALS = [
@@ -46,7 +46,7 @@ def load_jsonl(path):
 
 def known_links():
     links = set()
-    for p in list(SKILLS.glob("*/SKILL.md")) + list(PRINCIPLES.glob("*.md")):
+    for p in list(PROMPTS.glob("*.md")) + list(PRINCIPLES.glob("*.md")):
         links.update(re.findall(r"x\.com/poteto/status/(\d+)",
                                 p.read_text(encoding="utf-8")))
     return links

@@ -20,7 +20,7 @@ Three questions; if one has no answer, leave it alone.
 
 ## Two kinds of entries
 
-`skills/` holds pasted instructions. `principles/` holds judgment criteria you must expand into an instruction yourself. Do not paste a principle as a prompt; you will only get an empty sentence.
+`prompts/` holds pasted instructions. `principles/` holds judgment criteria you must expand into an instruction yourself. Do not paste a principle as a prompt; you will only get an empty sentence.
 
 ## One reminder
 

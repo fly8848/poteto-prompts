@@ -6,22 +6,24 @@ A curated, annotated Chinese edition of the prompts Lauren Tan ([@poteto](https:
 
 This is not a hoard. Every entry answers three questions: what failure it targets, why it works, and how to adapt it to your own context.
 
+It is a personal reading collection of her useful prompts and notes. The scripts only collect and pre-screen; deciding what to keep is optional manual reading, not a required pipeline.
+
 ## What's inside
 
-**10 prompts**, one directory each, at `skills/<name>/SKILL.md`, always four sections: original, translation, what it solves, and how to adapt it.
+**10 prompts**, one file each, at `prompts/<name>.md`, always four sections: original, translation, what it solves, and how to adapt it.
 
 | ID | Prompt | Use |
 |---|---|---|
-| [A01](skills/delusional-goals/SKILL.md) | Delusional goals | Push an agent past local fixes |
-| [A02](skills/trust-pyramid/SKILL.md) | Trust pyramid | Decide where to spend effort |
-| [A03](skills/audit-unstructured-text/SKILL.md) | Audit unstructured text | Clean up rule docs that keep growing |
-| [A04](skills/rageprompt/SKILL.md) | Rageprompt | Stress-test and parallel-task phrasing |
-| [A05](skills/music-spec/SKILL.md) | Music generation spec | Pin details with a spec, not wishes |
-| [A06](skills/learn-new-words/SKILL.md) | Learn new words | Vocabulary sets the ceiling on demand |
-| [A07](skills/reframe/SKILL.md) | Teach the words, then rewrite | When you cannot say what you want |
-| [A08](skills/no-useless-comments/SKILL.md) | Remove useless comments | Break the chain of bad examples |
-| [A09](skills/build-your-team/SKILL.md) | Build your team | Configure bots like onboarding new people |
-| [A10](skills/embrace-the-slop/SKILL.md) | Embrace the slop | Generate divergent prototypes before refining |
+| [A01](prompts/delusional-goals.md) | Delusional goals | Push an agent past local fixes |
+| [A02](prompts/trust-pyramid.md) | Trust pyramid | Decide where to spend effort |
+| [A03](prompts/audit-unstructured-text.md) | Audit unstructured text | Clean up rule docs that keep growing |
+| [A04](prompts/rageprompt.md) | Rageprompt | Stress-test and parallel-task phrasing |
+| [A05](prompts/music-spec.md) | Music generation spec | Pin details with a spec, not wishes |
+| [A06](prompts/learn-new-words.md) | Learn new words | Vocabulary sets the ceiling on demand |
+| [A07](prompts/reframe.md) | Teach the words, then rewrite | When you cannot say what you want |
+| [A08](prompts/no-useless-comments.md) | Remove useless comments | Break the chain of bad examples |
+| [A09](prompts/build-your-team.md) | Build your team | Configure bots like onboarding new people |
+| [A10](prompts/embrace-the-slop.md) | Embrace the slop | Generate divergent prototypes before refining |
 
 **7 principles** in [`principles/`](principles/). They are judgment criteria, not finished prompts; expand them yourself when you need a concrete instruction.
 
@@ -36,7 +38,7 @@ Start with [how to read one entry](docs/guide/01-how-to-read.md): what each of t
 All three must hold:
 
 1. Written for AI: the subject is AI, not the reader.
-2. Executable: it can be pasted into a chat box or turned into a skill.
+2. Executable: it can be pasted into a chat box.
 3. Portable: it still holds after changing domains.
 
 Only her own writing; replies count. Reposts and quotes of other people are excluded.
@@ -44,15 +46,12 @@ Only her own writing; replies count. Reposts and quotes of other people are excl
 ## Repo layout
 
 ```text
-skills/<name>/SKILL.md   one prompt per directory, with name/description front matter
+prompts/<name>.md       one prompt per file, with name/description front matter
 principles/<name>.md     principles, read-only
 docs/guide/              getting-started notes
 index.md                 all entries at a glance
-.claude-plugin/          plugin manifest; install it to let an agent search these entries
 update.py                incremental update from the top of the timeline, deduped by ID
 collect_fx.py            timeline collection with a cursor
-collect_wayback.py       list historical URLs from an archive site
-fetch_wayback.py         verify authorship step by step by ID
 NOTICE.md                copyright and attribution
 LICENSE                  license for scripts and translations
 ```
@@ -82,7 +81,7 @@ Entries are removed immediately on request from the author or rights holder.
 - 17 entries curated, covering 2026-10-09 to 2026-12-16.
 - 548 raw items, covering 2026-05 to 2026-12-16 (early items recovered from an archive site).
 - No further backfill; incremental only.
-- Plan: review new raw items monthly and promote what deserves a place in `skills/` or `principles/`.
+- Plan: review new raw items monthly and promote what deserves a place in `prompts/` or `principles/`.
 
 ## Contributing
 
