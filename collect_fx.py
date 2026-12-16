@@ -19,7 +19,7 @@ UA = (
 ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "raw" / "poteto.jsonl"
 STATE = ROOT / "state.json"
-BASE = f"https://api.fxtwitter.com/2/profile/{HANDLE}/statuses"
+BASE = f"https://api.fxtwitter.com/2/profile/{HANDLE}/statuses?with_replies=true"
 PROXY = "http://127.0.0.1:7890"
 MAX_PAGES = int(sys.argv[1]) if len(sys.argv) > 1 else 6
 
@@ -88,7 +88,7 @@ def main() -> None:
 
     while pages < MAX_PAGES:
         pages += 1
-        url = BASE + ("?cursor=" + urllib.parse.quote(cursor) if cursor else "")
+        url = BASE + ("&cursor=" + urllib.parse.quote(cursor) if cursor else "")
         try:
             data = fetch(url)
         except Exception as e:

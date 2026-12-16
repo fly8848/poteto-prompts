@@ -61,7 +61,7 @@ The raw timeline archive stays in local `raw/` and is not published with the rep
 
 ## Data source
 
-The public X timeline endpoint; no login and no stored account credentials. Collection keeps only content authored by her. Screening is a human decision; scripts only pre-filter.
+The public X timeline endpoint; no login and no stored account credentials. Collection keeps only content authored by her, including replies to other people. Screening is a human decision; scripts only pre-filter.
 
 Incremental update, idempotent:
 
@@ -80,7 +80,7 @@ Entries are removed immediately on request from the author or rights holder.
 ## Status
 
 - 17 entries curated, covering 2026-10-09 to 2026-12-16.
-- 495 raw items, covering 2026-05 to 2026-12-16 (early items recovered from an archive site).
+- 548 raw items, covering 2026-05 to 2026-12-16 (early items recovered from an archive site).
 - No further backfill; incremental only.
 - Plan: review new raw items monthly and promote what deserves a place in `skills/` or `principles/`.
 
