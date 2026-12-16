@@ -17,7 +17,7 @@ SKILLS = ROOT / "skills"
 PRINCIPLES = ROOT / "principles"
 
 SIGNALS = [
-    (re.compile(r"\bprompt", re.I), "prompt", 2),
+    (re.compile(r"prompt", re.I), "prompt", 2),
     (re.compile(r"^\s*•", re.M), "bullet", 2),
     (re.compile(r"^\s*\d\.\s", re.M), "numbered", 1),
     (re.compile(r"```"), "code", 1),

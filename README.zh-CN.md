@@ -10,7 +10,7 @@ A curated, annotated Chinese edition of the prompts Lauren Tan publishes on X.
 
 ## 里面有什么
 
-**9 条提示词**，一条一个目录，路径 `skills/<name>/SKILL.md`，固定四段：原文、译文、它解决什么、怎么迁移。
+**10 条提示词**，一条一个目录，路径 `skills/<name>/SKILL.md`，固定四段：原文、译文、它解决什么、怎么迁移。
 
 | 编号 | 条目 | 用途 |
 |---|---|---|
@@ -23,6 +23,7 @@ A curated, annotated Chinese edition of the prompts Lauren Tan publishes on X.
 | [A07](skills/reframe/SKILL.md) | 教术语，然后重写 | 说不清想要什么时用 |
 | [A08](skills/no-useless-comments/SKILL.md) | 清理无用注释 | 断掉坏例子的传播链 |
 | [A09](skills/build-your-team/SKILL.md) | 搭你的团队 | 像带新人一样配 bot |
+| [A10](skills/embrace-the-slop/SKILL.md) | 拥抱垃圾（先乱后收） | 先群发粗糙原型，再从混乱里挑方向 |
 
 **7 条心法**，在 [`principles/`](principles/)。不是成品提示词，是判断依据，要用时自己扩写成指令。
 
@@ -80,8 +81,8 @@ python update.py
 
 ## 状态
 
-- 已经整理成条目 16 条，覆盖 2026-10-09 至 2026-12-14
-- 原始层 489 条，覆盖 2026-05 至 2026-12-14（早期部分是存档站补的）
+- 已经整理成条目 17 条，覆盖 2026-10-09 至 2026-12-16
+- 原始层 495 条，覆盖 2026-05 至 2026-12-16（早期部分是存档站补的）
 - 不再往前回溯，只跑增量
 - 计划每月把新增的原始条目过一遍，该收的收进 `skills/` 或 `principles/`
 
