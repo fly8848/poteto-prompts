@@ -8,7 +8,7 @@ This is not a hoard. Every entry answers three questions: what failure it target
 
 ## What's inside
 
-**9 prompts**, one directory each, at `skills/<name>/SKILL.md`, always four sections: original, translation, what it solves, and how to adapt it.
+**10 prompts**, one directory each, at `skills/<name>/SKILL.md`, always four sections: original, translation, what it solves, and how to adapt it.
 
 | ID | Prompt | Use |
 |---|---|---|
@@ -21,6 +21,7 @@ This is not a hoard. Every entry answers three questions: what failure it target
 | [A07](skills/reframe/SKILL.md) | Teach the words, then rewrite | When you cannot say what you want |
 | [A08](skills/no-useless-comments/SKILL.md) | Remove useless comments | Break the chain of bad examples |
 | [A09](skills/build-your-team/SKILL.md) | Build your team | Configure bots like onboarding new people |
+| [A10](skills/embrace-the-slop/SKILL.md) | Embrace the slop | Generate divergent prototypes before refining |
 
 **7 principles** in [`principles/`](principles/). They are judgment criteria, not finished prompts; expand them yourself when you need a concrete instruction.
 
@@ -78,8 +79,8 @@ Entries are removed immediately on request from the author or rights holder.
 
 ## Status
 
-- 16 entries curated, covering 2026-10-09 to 2026-12-14.
-- 489 raw items, covering 2026-05 to 2026-12-14 (early items recovered from an archive site).
+- 17 entries curated, covering 2026-10-09 to 2026-12-16.
+- 495 raw items, covering 2026-05 to 2026-12-16 (early items recovered from an archive site).
 - No further backfill; incremental only.
 - Plan: review new raw items monthly and promote what deserves a place in `skills/` or `principles/`.
 

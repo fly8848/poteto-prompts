@@ -1,6 +1,6 @@
 # 索引
 
-共 16 条。提示词在 `skills/`，一个目录一条；心法在 `principles/`。
+共 17 条。提示词在 `skills/`，一个目录一条；心法在 `principles/`。
 
 | 编号 | 标题 | 日期 | 类型 | 标签 | 原文 |
 |---|---|---|---|---|---|
@@ -13,6 +13,7 @@
 | [A07](skills/reframe/SKILL.md) | 教术语，然后重写 | 2026-11-24（推文）/ skill 正文 | 提示词 | 术语 / 需求澄清 / skill | [原帖](https://x.com/poteto/status/2125029185379008573) |
 | [A08](skills/no-useless-comments/SKILL.md) | 清理无用注释 | 2026-10-13 | 提示词 | 代码库治理 / 多 agent 派活 | [原帖](https://x.com/poteto/status/2110149626133438732) |
 | [A09](skills/build-your-team/SKILL.md) | 让 bot 读这条，然后帮你搭团队 | 2026-10-31 | 提示词 | agent 配置 / 团队 / 复述确认 | [原帖](https://x.com/poteto/status/2116576229319233596) |
+| [A10](skills/embrace-the-slop/SKILL.md) | 拥抱垃圾（先乱后收） | 2026-12-16 | 提示词 | 原型探索 / 设计空间 / 多 agent / 熵 | [原帖](https://x.com/poteto/status/2132991639727849748) |
 | [B01](principles/small-patches-harm.md) | 小补丁有害 | 2026-11-14 | 心法 |  | [原帖](https://x.com/poteto/status/2121646643124809848) |
 | [B02](principles/adversarial-reviews-waste-tokens.md) | 对抗式评审是浪费 token | 2026-11-03 | 心法 |  | [原帖](https://x.com/poteto/status/2117437607940681849) |
 | [B03](principles/comments-are-viruses.md) | 注释是病毒 | 2026-10-13 | 心法 |  | 见 A08 |
