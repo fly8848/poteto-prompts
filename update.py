@@ -51,6 +51,7 @@ def main() -> None:
         time.sleep(2.5)
 
     if fresh:
+        cf.OUT.parent.mkdir(parents=True, exist_ok=True)
         with cf.OUT.open("a", encoding="utf-8") as f:
             for rec in sorted(fresh.values(), key=lambda r: r.get("created_at") or ""):
                 f.write(json.dumps(rec, ensure_ascii=False) + "\n")
