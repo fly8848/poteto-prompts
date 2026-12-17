@@ -5,6 +5,7 @@
 翻页状态存 state.json，接口报错就停，下次从断点续跑。
 """
 import json
+import os
 import pathlib
 import sys
 import time
@@ -20,14 +21,13 @@ ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "raw" / "poteto.jsonl"
 STATE = ROOT / "state.json"
 BASE = f"https://api.fxtwitter.com/2/profile/{HANDLE}/statuses?with_replies=true"
-PROXY = "http://127.0.0.1:7890"
+PROXY = os.environ.get("POTETO_PROXY", "http://127.0.0.1:7890")  # 空字符串 = 直连（服务器无本机代理）
 MAX_PAGES = int(sys.argv[1]) if len(sys.argv) > 1 else 6
 
 
 def fetch(url: str, tries: int = 3) -> dict:
-    opener = urllib.request.build_opener(
-        urllib.request.ProxyHandler({"https": PROXY, "http": PROXY})
-    )
+    handler = urllib.request.ProxyHandler({"https": PROXY, "http": PROXY}) if PROXY else urllib.request.ProxyHandler({})
+    opener = urllib.request.build_opener(handler)
     last = None
     for i in range(tries):
         try:
