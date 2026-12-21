@@ -79,7 +79,7 @@ Entries are removed immediately on request from the author or rights holder.
 ## Status
 
 - 17 entries curated, covering 2026-10-09 to 2026-12-16.
-- 548 raw items, covering 2026-05 to 2026-12-16 (early items recovered from an archive site).
+- 576 raw items, covering 2026-05 to 2026-12-16 (early items recovered from an archive site).
 - No further backfill; incremental only.
 - Plan: review new raw items monthly and promote what deserves a place in `prompts/` or `principles/`.
 
