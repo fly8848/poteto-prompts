@@ -12,7 +12,7 @@ A curated, annotated Chinese edition of the prompts Lauren Tan publishes on X.
 
 ## 里面有什么
 
-**10 条提示词**，一条一个文件，路径 `prompts/<name>.md`，固定四段：原文、译文、它解决什么、怎么迁移。
+**11 条提示词**，一条一个文件，路径 `prompts/<name>.md`，固定四段：原文、译文、它解决什么、怎么迁移。
 
 | 编号 | 条目 | 用途 |
 |---|---|---|
@@ -26,8 +26,9 @@ A curated, annotated Chinese edition of the prompts Lauren Tan publishes on X.
 | [A08](prompts/no-useless-comments.md) | 清理无用注释 | 断掉坏例子的传播链 |
 | [A09](prompts/build-your-team.md) | 搭你的团队 | 像带新人一样配 bot |
 | [A10](prompts/embrace-the-slop.md) | 拥抱垃圾（先乱后收） | 先群发粗糙原型，再从混乱里挑方向 |
+| [A11](prompts/be-empirical.md) | 在提示词里撒 empirical(ly) | 让 agent 拿实证证明结论 |
 
-**7 条心法**，在 [`principles/`](principles/)。不是成品提示词，是判断依据，要用时自己扩写成指令。
+**10 条心法**，在 [`principles/`](principles/)。不是成品提示词，是判断依据，要用时自己扩写成指令。
 
 全部条目见 [索引](index.md)。
 
@@ -80,7 +81,7 @@ python update.py
 
 ## 状态
 
-- 已经整理成条目 17 条，覆盖 2026-10-09 至 2026-12-16
+- 已经整理成条目 21 条，覆盖 2026-05-28 至 2026-12-16
 - 原始层 576 条，覆盖 2026-05 至 2026-12-16（早期部分是存档站补的）
 - 不再往前回溯，只跑增量
 - 计划每月把新增的原始条目过一遍，该收的收进 `prompts/` 或 `principles/`

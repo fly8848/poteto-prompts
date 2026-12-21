@@ -10,7 +10,7 @@ It is a personal reading collection of her useful prompts and notes. The scripts
 
 ## What's inside
 
-**10 prompts**, one file each, at `prompts/<name>.md`, always four sections: original, translation, what it solves, and how to adapt it.
+**11 prompts**, one file each, at `prompts/<name>.md`, always four sections: original, translation, what it solves, and how to adapt it.
 
 | ID | Prompt | Use |
 |---|---|---|
@@ -24,8 +24,9 @@ It is a personal reading collection of her useful prompts and notes. The scripts
 | [A08](prompts/no-useless-comments.md) | Remove useless comments | Break the chain of bad examples |
 | [A09](prompts/build-your-team.md) | Build your team | Configure bots like onboarding new people |
 | [A10](prompts/embrace-the-slop.md) | Embrace the slop | Generate divergent prototypes before refining |
+| [A11](prompts/be-empirical.md) | Be empirical | Make the agent prove conclusions with evidence |
 
-**7 principles** in [`principles/`](principles/). They are judgment criteria, not finished prompts; expand them yourself when you need a concrete instruction.
+**10 principles** in [`principles/`](principles/). They are judgment criteria, not finished prompts; expand them yourself when you need a concrete instruction.
 
 All entries: [index](index.md).
 
@@ -78,7 +79,7 @@ Entries are removed immediately on request from the author or rights holder.
 
 ## Status
 
-- 17 entries curated, covering 2026-10-09 to 2026-12-16.
+- 21 entries curated, covering 2026-05-28 to 2026-12-16.
 - 576 raw items, covering 2026-05 to 2026-12-16 (early items recovered from an archive site).
 - No further backfill; incremental only.
 - Plan: review new raw items monthly and promote what deserves a place in `prompts/` or `principles/`.
