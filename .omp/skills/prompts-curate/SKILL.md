@@ -24,7 +24,7 @@ description: 整理 poteto-prompts 的 inbox 未判断候选：拉取仓库、�
    ```
 5. **0 条就结束**：报告「未判断候选 0 条」，不改 state、不开 issue。
 6. **逐条判断**：对清单每条在 `raw/poteto.jsonl` 按 `id` 取原文（JSON 解析，别用正则硬切），按收录标准判断收或不收并给理由。
-7. **值得收的：开 issue**：先用 `gh issue list --state all --search "<原帖 URL 或 id>"` 查重，已有就列链接；没有则 `gh issue create --title "收进 prompts：<主题>"`（心法类用「收进 principles：<主题>」），正文含原帖链接、日期、符合标准的原因、建议落点（`prompts/` 或 `principles/`）、原文要点。后续收录由人处理。
+7. **值得收的：开 issue**：先用 `gh issue list --state all --search "<原帖 URL 或 id>"` 查重，已有就列链接；没有则 `gh issue create --title "收进 prompts：<主题>"`（心法类用「收进 principles：<主题>」），正文只写：现象/模式一两句、原帖链接与日期、符合标准的原因、建议落点（`prompts/` 或 `principles/`）；不贴长代码或长原文要点，不给实现方案，具体处理交给对方。后续收录由人处理。
 8. **不收的**：不开 issue，最终回复逐条写 `id + 理由`。
 9. **更新 state**：本次判断过的所有 id（收与不收）去重并入 `curate-state.json`（2 空格缩进 + 末尾换行）；未判断的不写。
 
